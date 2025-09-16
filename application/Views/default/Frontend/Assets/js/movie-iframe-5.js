@@ -1,0 +1,1 @@
+"use strict";var _require=require("./utils"),hideElement=_require.hideElement;hideElement("short-desc","btn-desc");

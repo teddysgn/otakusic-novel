@@ -1,0 +1,1 @@
+"use strict";function hideElement(e,n){$(n).on("click",(function(){$(e).hide()}))}hideElement("short-desc","btn-desc");

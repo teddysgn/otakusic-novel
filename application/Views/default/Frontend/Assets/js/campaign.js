@@ -1,0 +1,1 @@
+"use strict";document.addEventListener("DOMContentLoaded",(function(){$("input[type=text]").val(1111)}));
